@@ -1,0 +1,10 @@
+# Prompt for Codex
+
+Continue the Braude-grounded assistant in this project. First inspect the existing code, changes and tests; preserve existing functionality.
+Gemini interprets the student's language; verified Braude sources supply facts. Do not invent facts or call unverified demo data official.
+Use the recommended curriculum as the baseline. Adapt only when necessary, accounting for a student's failed course and all blocked courses, subject to verified rules and availability. Aim for 16–24 credits if feasible; never invent courses to reach the range.
+Integrate the official public general-timetable prerequisites: https://info.braude.ac.il/yedion/fireflyweb.aspx?prgname=Enter_Search. Preserve course identity, year, program/population, relationship type, alternatives and provenance. Unknown is not the same as no prerequisite.
+Propagate the correct year through client, API, intent and index; fail safely on missing or ambiguous scope rather than choosing an arbitrary year. For uncertain or missing information, say so and direct students to a verified relevant college contact.
+Current state: backend/curriculum-index.mjs uses course/program/year buckets and rebuilds on refresh. Its selector accepts an optional year, but the client and strict API do not pass it yet. Public timetable prerequisites are not integrated.
+Verify source behavior and current availability; do not claim full-site coverage or live Gemini verification without evidence. Add focused tests for scope, ambiguity, refresh, prerequisites and planning. Update README honestly. The last local/mock run passed 35 tests, not proof of complete source coverage.
+Keep statements on separate lines, add useful comments for non-obvious logic and review the code already written. Do not expose .env or credentials. Report what was completed and what remains; do not publish or transmit project data without authorization.
