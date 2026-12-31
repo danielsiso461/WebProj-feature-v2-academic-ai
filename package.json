@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "tailwindcss": "3.4.19",
-    "vite": "6.4.1"
+    "vite": "6.4.6"
   },
   "dependencies": {
     "mongodb": "7.10.1",
